@@ -1,0 +1,10 @@
+{
+  "name": "Connect2Care Prevent (Prototype)",
+  "short_name": "C2C Prevent",
+  "description": "Prototype diabetes-prevention navigation tool. Synthetic data only.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#142740",
+  "icons": []
+}

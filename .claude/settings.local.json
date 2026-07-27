@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(npm install zod recharts)",
+      "PowerShell(npm install -D vitest @vitejs/plugin-react jsdom @testing-library/react @testing-library/jest-dom @testing-library/user-event)",
+      "PowerShell(npm test)",
+      "PowerShell($dirs = @\\(\"onboarding\",\"results\",\"education\",\"enroll\",\"checkin\",\"profile\",\"schedule\",\"progress\",\"messages\"\\); foreach \\($d in $dirs\\) { New-Item -ItemType Directory -Force \"src\\\\app\\\\participant\\\\$d\" | Out-Null }; New-Item -ItemType Directory -Force \"src\\\\app\\\\participant\\\\education\\\\[moduleId]\" | Out-Null; New-Item -ItemType Directory -Force \"src\\\\app\\\\api\\\\checkin\" | Out-Null; $navDirs = @\\(\"cohort\",\"results\",\"export\"\\); foreach \\($d in $navDirs\\) { New-Item -ItemType Directory -Force \"src\\\\app\\\\navigator\\\\$d\" | Out-Null }; New-Item -ItemType Directory -Force \"src\\\\app\\\\navigator\\\\participants\\\\[participantId]\" | Out-Null; Write-Output \"done\")",
+      "PowerShell(npm run typecheck)",
+      "PowerShell(npm run lint)",
+      "PowerShell(npm run build)"
+    ]
+  }
+}
